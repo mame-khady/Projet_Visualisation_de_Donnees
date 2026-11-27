@@ -1,6 +1,6 @@
 ##Membres du groupe :
-- ** Chaima Bouti**
-- ** Mame Khady Mbacke LEYE**
+- **Chaima Bouti**
+- **Mame Khady Mbacke LEYE**
 - **Luiz Eduardo Akazawa Nora** 
 
 
