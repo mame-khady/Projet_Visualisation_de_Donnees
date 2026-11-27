@@ -106,7 +106,7 @@ td:first-child{font-weight:700}
 
 <section id="s8">
 <h2>Lecture avec le cours : nature des données et encodages</h2>
-<p>Chaque graphique respecte le classement de Mackinlay : <b>position et longueur</b> pour le quantitatif, <b>teinte</b> réservée au nominal, une seule teinte vive (le <i>pop-out</i> préattentif) pour mettre la France en évidence.</p>
+<p>Nous suivons le classement de Mackinlay : <b>position et longueur</b> (rangs 1 et 2) pour le quantitatif, <b>teinte</b> réservée au nominal, une teinte vive (le <i>pop-out</i> préattentif) pour mettre la France en évidence. Deux choix s’en écartent volontairement : le donut (angle, rang 3) et les barres empilées (longueur sans base commune) servent à montrer des <b>parties d’un tout</b>, avec les valeurs écrites pour compenser la perte de précision.</p>
 <figure><div class="tw"><table>
 <tr><th>Variable</th><th>Nature / échelle</th><th>Variable visuelle</th><th>Pourquoi</th></tr>
 <tr><td>Part d’entreprises (%)</td><td class="sc"><span class="q">quantitatif</span><span class="q">rapport</span></td><td>Longueur, position</td><td>Rang le plus précis pour comparer des quantités ; zéro réel.</td></tr>
@@ -116,6 +116,9 @@ td:first-child{font-weight:700}
 <tr><td>Indicateur de tension</td><td class="sc"><span class="q">quantitatif</span><span class="q">intervalle</span></td><td>Position y + ligne de zéro</td><td>Zéro conventionnel (normalisation) : on le matérialise.</td></tr>
 <tr><td>Projets de recrutement</td><td class="sc"><span class="q">quantitatif</span><span class="q">rapport</span></td><td>Position y, aire sous la courbe</td><td>Comptage : le zéro est réel.</td></tr>
 <tr><td>Sexe, métier</td><td class="sc"><span class="n">nominal</span></td><td>Boutons + position</td><td>Comparaison de répartitions sur la même échelle.</td></tr>
+<tr><td>Nombre de technologies utilisées (1, 2, 3, 4+)</td><td class="sc"><span class="o">ordinal</span></td><td>Angle (donut) + luminosité croissante</td><td>Ordre rendu par l’opacité (rang 2 de l’ordinal) ; angle moins précis que la longueur, valeurs affichées.</td></tr>
+<tr><td>Groupes d’entreprises 1 à 5</td><td class="sc"><span class="o">ordinal</span></td><td>Longueur (barres empilées) + luminosité</td><td>Parties d’un tout à 100 % : seul le premier segment a une base commune.</td></tr>
+<tr><td>France / UE</td><td class="sc"><span class="n">nominal</span></td><td>Teinte + longueur (histogramme)</td><td>Deux catégories sans ordre : la teinte distingue, la longueur compare.</td></tr>
 </table></div></figure>
 </section>
 

@@ -1,3 +1,9 @@
+##Membres du groupe :
+- ** Chaima Bouti**
+- ** Mame Khady Mbacke LEYE**
+- **Luiz Eduardo Akazawa Nora** 
+
+
 # Projet de Visualisation de Données
 
 Dans notre cours de visualisation des données, nous avons choisi de répondre à la question :
