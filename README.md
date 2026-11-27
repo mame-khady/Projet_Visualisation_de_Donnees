@@ -1,4 +1,4 @@
-##Membres du groupe :
+## Membres du groupe :
 - **Chaima Bouti**
 - **Mame Khady Mbacke LEYE**
 - **Luiz Eduardo Akazawa Nora** 
