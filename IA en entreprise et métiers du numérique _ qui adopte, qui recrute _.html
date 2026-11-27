@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IA en entreprise et métiers du numérique : qui adopte, qui recrute ?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;400;700;800&display=swap">
+<style>
+:root{--bg:#ffffff;--fg:#12152b;--mut:#585f86;--card:#f6f7fc;--a:#00927c;--b:#d1195f;--c:#b57800;--gr:#12152b22;--glow:#0000;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 "Bricolage Grotesque",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(60vw 50vh at 85% 5%,color-mix(in srgb,var(--b) 8%,transparent),transparent),radial-gradient(50vw 50vh at 0% 40%,color-mix(in srgb,var(--a) 7%,transparent),transparent)}
+section{max-width:960px;margin:0 auto;padding:12vh 22px 4vh}
+h1{font-size:clamp(40px,8vw,92px);line-height:.98;font-weight:800;letter-spacing:-.035em;margin:0 0 .3em}
+h2{font-size:clamp(26px,4.4vw,44px);line-height:1.08;font-weight:800;letter-spacing:-.02em;margin:0 0 .4em;max-width:20em}
+p{max-width:38em;color:var(--mut)} p b,li b{color:var(--fg)}
+.k{color:var(--a);font-weight:700}.k2{color:var(--b);font-weight:700}.k3{color:var(--c);font-weight:700}
+figure{margin:28px 0;background:var(--card);border:1px solid var(--gr);border-radius:18px;padding:18px 16px 12px;position:relative;box-shadow:0 0 60px var(--glow)}
+figcaption{font-size:13px;color:var(--mut);padding:6px 4px 0}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+button{font:700 14px inherit;font-family:inherit;color:var(--fg);background:transparent;border:1.5px solid var(--gr);border-radius:99px;padding:6px 16px;cursor:pointer;transition:.2s}
+button:hover{border-color:var(--a)}button.on{background:var(--a);color:var(--bg);border-color:var(--a)}
+button:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+svg{width:100%;height:auto;display:block;overflow:visible}svg text{fill:var(--fg);font:500 13px "Bricolage Grotesque",sans-serif}
+svg .v{font-weight:800;fill:var(--fg)}svg .ax{fill:var(--mut);font-size:12px}svg .gl{stroke:var(--gr)}
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(5px,1.4vw,12px);max-width:420px}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--gr);transition:background .5s,box-shadow .5s,transform .5s}
+.dots i.on{background:var(--a);box-shadow:0 0 14px var(--a);transform:scale(1.08)}
+.hero{display:flex;gap:6vw;align-items:center;flex-wrap:wrap}
+.big{font-size:clamp(90px,20vw,210px);font-weight:800;line-height:.9;letter-spacing:-.05em;color:var(--a)}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--a);border-radius:10px;padding:8px 12px;font-size:13px;opacity:0;transition:opacity .15s;z-index:3;white-space:nowrap}
+.cut{border-left:4px solid var(--b);padding:2px 0 2px 16px;margin:24px 0;color:var(--fg);max-width:40em}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;min-width:640px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--gr);vertical-align:top}th{color:var(--a)}
+td:first-child{font-weight:700}
+.sc{display:flex;gap:6px;flex-wrap:wrap}.sc span{font-size:12px;padding:2px 9px;border-radius:99px;border:1px solid var(--gr)}
+.sc .q{border-color:var(--a);color:var(--a)}.sc .n{border-color:var(--b);color:var(--b)}.sc .o{border-color:var(--c);color:var(--c)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<section id="s0" style="padding-top:14vh">
+<div class="hero"><div>
+<h1>L’IA entre<br>en entreprise.<br>Qui recrute&nbsp;?</h1>
+<p>Entre 2023 et 2025, la part des entreprises françaises utilisant l’intelligence artificielle a <b>triplé</b>. Les métiers du numérique en sont-ils le moteur, la victime ou le goulot d’étranglement&nbsp;? Enquête dans les données Insee et Dares.</p>
+<div class="ctl" id="hy"></div></div>
+<div><div class="big"><span id="hn">18</span><small style="font-size:.28em"> %</small></div>
+<p style="margin:6px 0 14px">des entreprises de 10 salariés ou plus utilisent l’IA (<span id="hu" class="k3">UE : 20 %</span>)</p>
+<div class="dots" id="dots" aria-label="100 entreprises, dont une part utilise l’IA"></div></div></div>
+<p class="cut">Honnêteté méthodologique : les séries d’adoption (2023-2025) et de recrutement (2011-2023) ne se recouvrent qu’en 2023. On ne peut donc pas prouver de causalité ; on compare <b>qui adopte</b>, <b>qui recrute</b> et <b>ce qui bloque</b>.</p>
+</section>
+
+<section id="s1">
+<h2>L’IA se diffuse… mais inégalement selon le secteur</h2>
+<p>L’information-communication est à <b class="k">59&nbsp;%</b> en 2025 ; la construction et les transports restent sous 10&nbsp;%. Cliquez ou lancez la lecture pour voir le classement bouger.</p>
+<figure><div class="ctl" id="c1"></div><div id="g1"></div><figcaption>Part des entreprises utilisant au moins une technologie d’IA, France. Source : Insee, enquêtes TIC 2023-2025.</figcaption></figure>
+</section>
+
+<section id="s2">
+<h2>La France, 15<sup>e</sup> sur 27</h2>
+<p>De 2024 à 2025, presque tous les pays accélèrent. La France (<b class="k2">18&nbsp;%</b>) reste sous la moyenne européenne ; le Danemark est à 42&nbsp;%.</p>
+<figure><div id="g2"></div><figcaption>Segment = progression 2024 → 2025. Cercle vide : 2024 ; plein : 2025. Source : Eurostat, Insee.</figcaption></figure>
+</section>
+
+<section id="s3">
+<h2>Ce que l’IA sait faire : surtout lire et écrire</h2>
+<p>L’analyse de texte passe de 15 à <b class="k">48&nbsp;%</b>, la génération de langage de 11 à <b class="k">45&nbsp;%</b> : un usage qui touche directement les métiers de bureau et de communication.</p>
+<figure><div class="ctl" id="c3"></div><div id="g3"></div><figcaption>Part des effectifs salariés des entreprises mobilisant chaque technologie. « n/d » : non demandée en 2023-2024.</figcaption></figure>
+</section>
+
+<section id="s9">
+<h2>Une même IA, des usages très différents</h2>
+<p>En 2025, un quart des entreprises utilisent <b class="k2">4 technologies ou plus</b> (13 % en 2024). Et la concentration est forte : les 10 % d’entreprises aux usages les plus diversifiés emploient <b class="k">48 %</b> des salariés.</p>
+<figure><div class="ctl" id="c10"></div><div id="g10"></div><figcaption>Nombre de technologies d’IA utilisées par les entreprises utilisatrices (diagramme circulaire, variable ordinale : l’opacité croît avec le nombre). Source : Insee, tableau complémentaire 4.</figcaption></figure>
+<figure><div id="g11"></div><figcaption>Barres empilées à 100 % : groupes d’entreprises du Groupe 1 (usages ciblés) au Groupe 5 (usages très diversifiés). Source : Insee, tableau complémentaire 5.</figcaption></figure>
+<figure><div id="g12"></div><figcaption>Histogramme : adoption de l’IA en 2025 selon la taille, France et Union européenne. Source : Eurostat, Insee.</figcaption></figure>
+</section>
+
+<section id="s4">
+<h2>Pendant ce temps, le marché du numérique se tend</h2>
+<p>Les projets de recrutement d’ingénieurs informatiques ont culminé à 55&nbsp;000 en 2019 ; ceux de techniciens ont <b class="k2">plus que doublé</b> depuis 2011. Survolez la courbe.</p>
+<figure><div class="ctl" id="c4"></div><div id="g4"></div><div class="tip" id="tp"></div><figcaption>Source : Dares, France Travail, base métiers en tension. Tension : indicateur normalisé, 0 = situation moyenne 2011-2022.</figcaption></figure>
+</section>
+
+<section id="s5">
+<h2>Le point commun : la taille</h2>
+<p>Les grandes entreprises adoptent l’IA <b class="k">et</b> recrutent des spécialistes TIC : 58&nbsp;% et 52&nbsp;% à 250 salariés ou plus, contre 15&nbsp;% et 5&nbsp;% à 10-49. Mais toutes peinent à embaucher (54 à 65&nbsp;%).</p>
+<figure><div class="ctl" id="c5"></div><div id="g5"></div><figcaption>Adoption 2025, recrutement et difficultés 2024. Source : Insee, enquêtes TIC.</figcaption></figure>
+<p>À caractéristiques égales, un modèle logistique montre que disposer de <b>plus de 15&nbsp;% d’ingénieurs et cadres techniques</b> multiplie par 1,8 les chances d’utiliser l’IA : les compétences numériques sont un levier d’adoption.</p>
+<figure><div id="g6"></div><figcaption>Odds ratios 2025 (effets significatifs à 5 %). Référence = 1. Source : Insee, tableau complémentaire 6.</figcaption></figure>
+</section>
+
+<section id="s6">
+<h2>Mêmes freins des deux côtés : l’expertise manque</h2>
+<p>Les entreprises qui n’utilisent pas l’IA invoquent d’abord l’absence d’utilité, puis le <b class="k">manque d’expertise</b> (54&nbsp;%, 73&nbsp;% chez les grandes). Côté recrutement, <b class="k2">86&nbsp;%</b> des entreprises en difficulté manquent simplement de candidatures.</p>
+<figure><div class="ctl" id="c7"></div><div id="g7"></div><figcaption>Raisons de non-utilisation de l’IA, 2025 (en %).</figcaption></figure>
+<figure><div id="g8"></div><figcaption>Difficultés pour recruter des spécialistes TIC, 2024 (en % des entreprises en difficulté).</figcaption></figure>
+</section>
+
+<section id="s7">
+<h2>Qui sont les 1,46 million de professionnels du numérique&nbsp;?</h2>
+<p>Ils représentent 5&nbsp;% des personnes en emploi, 68&nbsp;% ont un diplôme supérieur long, mais seulement <b class="k2">3&nbsp;%</b> exercent dans l’analyse de données et l’IA, et les femmes ne sont que 24&nbsp;% des effectifs.</p>
+<figure><div class="ctl" id="c9"></div><div id="g9"></div><figcaption>Répartition par famille de métiers (en %). Source : Insee, enquête Emploi 2025.</figcaption></figure>
+</section>
+
+<section id="s8">
+<h2>Lecture avec le cours : nature des données et encodages</h2>
+<p>Chaque graphique respecte le classement de Mackinlay : <b>position et longueur</b> pour le quantitatif, <b>teinte</b> réservée au nominal, une seule teinte vive (le <i>pop-out</i> préattentif) pour mettre la France en évidence.</p>
+<figure><div class="tw"><table>
+<tr><th>Variable</th><th>Nature / échelle</th><th>Variable visuelle</th><th>Pourquoi</th></tr>
+<tr><td>Part d’entreprises (%)</td><td class="sc"><span class="q">quantitatif</span><span class="q">rapport</span></td><td>Longueur, position</td><td>Rang le plus précis pour comparer des quantités ; zéro réel.</td></tr>
+<tr><td>Année</td><td class="sc"><span class="q">quantitatif</span><span class="q">intervalle</span></td><td>Position x, boutons ordonnés</td><td>Ordre temporel lu de gauche à droite.</td></tr>
+<tr><td>Secteur, pays, technologie</td><td class="sc"><span class="n">qualitatif</span><span class="n">nominal</span></td><td>Position (tri), teinte pour la France</td><td>Pas d’ordre naturel : on trie par valeur.</td></tr>
+<tr><td>Taille d’entreprise</td><td class="sc"><span class="o">qualitatif</span><span class="o">ordinal</span></td><td>Position ordonnée</td><td>10-49 &lt; 50-249 &lt; 250+ : l’ordre doit rester visible.</td></tr>
+<tr><td>Indicateur de tension</td><td class="sc"><span class="q">quantitatif</span><span class="q">intervalle</span></td><td>Position y + ligne de zéro</td><td>Zéro conventionnel (normalisation) : on le matérialise.</td></tr>
+<tr><td>Projets de recrutement</td><td class="sc"><span class="q">quantitatif</span><span class="q">rapport</span></td><td>Position y, aire sous la courbe</td><td>Comptage : le zéro est réel.</td></tr>
+<tr><td>Sexe, métier</td><td class="sc"><span class="n">nominal</span></td><td>Boutons + position</td><td>Comparaison de répartitions sur la même échelle.</td></tr>
+</table></div></figure>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),R={},reduce=matchMedia("(prefers-reduced-motion:reduce)").matches,T=reduce?0:800;
+function ctl(id,keys,fn,play){const e=$(id),bs=[];let tm;
+ const pick=k=>{bs.forEach(b=>b.classList.toggle("on",b.dataset.k==k));fn(k)};
+ keys.forEach(k=>{const b=document.createElement("button");b.textContent=k;b.dataset.k=k;b.onclick=()=>{clearInterval(tm);pick(k)};e.append(b);bs.push(b)});
+ if(play){const p=document.createElement("button");p.textContent="▶ Lecture";p.onclick=()=>{clearInterval(tm);let i=0;pick(keys[0]);tm=setInterval(()=>{i++;if(i>=keys.length)return clearInterval(tm);pick(keys[i])},1500)};e.append(p)}
+ return pick}
+function hbar(id,D,{col="var(--a)",max=100,lw=270,rh=30,u=" %",sort=true}={}){
+ const keys=Object.keys(D),lbl=D[keys[0]].map(d=>d[0]),H=lbl.length*rh+8,x=d3.scaleLinear([0,max],[0,800-lw-70]),
+ svg=d3.select(id).append("svg").attr("viewBox",`0 0 800 ${H}`),
+ g=svg.selectAll("g").data(lbl).join("g").attr("transform",(d,i)=>`translate(0,${i*rh})`);
+ g.append("text").attr("x",lw-10).attr("y",rh/2).attr("dy",".35em").attr("text-anchor","end").text(d=>d);
+ const r=g.append("rect").attr("x",lw).attr("y",5).attr("height",rh-10).attr("rx",4).attr("width",0).attr("fill",col),
+ v=g.append("text").attr("class","v").attr("y",rh/2).attr("dy",".35em").attr("x",lw+8);
+ return k=>{const m=new Map(D[k]),o=sort?[...lbl].sort((a,b)=>(m.get(b)??-1)-(m.get(a)??-1)):lbl;
+  g.transition().duration(T).attr("transform",d=>`translate(0,${o.indexOf(d)*rh})`);
+  r.transition().duration(T).attr("width",d=>x(m.get(d)??0)).attr("fill",d=>col=="hl"?(d.startsWith("Info")?"var(--a)":"var(--mut)"):col);
+  v.transition().duration(T).attr("x",d=>lw+8+x(m.get(d)??0)).text(d=>m.get(d)==null?"n/d":m.get(d)+u)}}
+
+/* Hero */
+const HY={2023:[6,8],2024:[10,13],2025:[18,20]},dots=d3.select("#dots").selectAll("i").data(d3.range(100)).join("i");let cur=0;
+function hero(y){const n=HY[y][0];dots.classed("on",d=>d<n).style("transition-delay",d=>(reduce?0:d*9)+"ms");
+ d3.select("#hn").transition().duration(T+400).textTween(()=>{const f=d3.interpolateRound(cur,n);return t=>f(t)});cur=n;$("#hu").textContent="UE : "+HY[y][1]+" %"}
+const hp=ctl("#hy",["2023","2024","2025"],hero);hp("2023");setTimeout(()=>hp("2025"),1400);
+
+/* 1 Secteurs */
+const SEC=[["Information-communication",30,42,59],["Act. spécialisées, scientifiques, techniques",14,17,33],["Activités immobilières",7,14,26],["Énergie, eau, déchets",5,9,19],["Services administratifs et de soutien",6,11,19],["Industrie manufacturière",5,7,17],["Commerce",4,10,13],["Hébergement-restauration",2,5,12],["Construction",2,3,10],["Transports et entreposage",2,5,9]];
+const s1=hbar("#g1",{2023:SEC.map(d=>[d[0],d[1]]),2024:SEC.map(d=>[d[0],d[2]]),2025:SEC.map(d=>[d[0],d[3]])},{max:65,col:"hl",lw:300});
+const p1=ctl("#c1",["2023","2024","2025"],s1,true);R.s1=()=>p1("2023");
+
+/* 2 Pays */
+const PAYS=[["Danemark",28,42],["Finlande",24,38],["Belgique",25,35],["Suède",25,35],["Luxembourg",24,34],["Pays-Bas",23,33],["Autriche",20,30],["Allemagne",20,26],["Estonie",14,23],["Slovénie",21,22],["Lituanie",9,21],["Malte",17,21],["Espagne",11,20],["Irlande",15,20],["UE à 27",13,20],["France",10,18],["Slovaquie",11,18],["Tchéquie",11,18],["Italie",8,16],["Croatie",12,15],["Lettonie",9,12],["Portugal",9,12],["Hongrie",7,10],["Bulgarie",6,9],["Chypre",8,9],["Grèce",10,9],["Pologne",6,8],["Roumanie",3,5]];
+(()=>{const rh=21,x=d3.scaleLinear([0,45],[160,760]),svg=d3.select("#g2").append("svg").attr("viewBox",`0 0 800 ${PAYS.length*rh+24}`);
+ svg.selectAll("line.gl").data([0,10,20,30,40]).join("line").attr("class","gl").attr("x1",d=>x(d)).attr("x2",d=>x(d)).attr("y1",0).attr("y2",PAYS.length*rh);
+ svg.selectAll("text.ax").data([0,10,20,30,40]).join("text").attr("class","ax").attr("x",d=>x(d)).attr("y",PAYS.length*rh+16).attr("text-anchor","middle").text(d=>d+" %");
+ const g=svg.selectAll("g.r").data(PAYS).join("g").attr("class","r").attr("transform",(d,i)=>`translate(0,${i*rh+rh/2})`),
+ col=d=>d[0]=="France"?"var(--b)":d[0]=="UE à 27"?"var(--c)":"var(--a)";
+ g.append("text").attr("x",150).attr("dy",".35em").attr("text-anchor","end").style("font-weight",d=>d[0]=="France"||d[0]=="UE à 27"?800:500).text(d=>d[0]);
+ g.append("line").attr("stroke",col).attr("stroke-width",3).attr("x1",d=>x(d[1])).attr("x2",d=>x(d[1]));
+ g.append("circle").attr("r",5).attr("cx",d=>x(d[1])).attr("fill","var(--card)").attr("stroke",col).attr("stroke-width",2);
+ const e=g.append("circle").attr("r",6).attr("cx",d=>x(d[1])).attr("fill",col);
+ e.append("title").text(d=>d[0]+" : "+d[1]+" % → "+d[2]+" %");
+ R.s2=()=>{g.select("line").transition().duration(T+600).delay((d,i)=>reduce?0:i*40).attr("x2",d=>x(d[2]));e.transition().duration(T+600).delay((d,i)=>reduce?0:i*40).attr("cx",d=>x(d[2]))}})();
+
+/* 3 Technologies */
+const TEC=[["Analyse de langage écrit",15,27,48],["Génération de langage (texte, voix)",11,22,45],["Génération d’images, vidéos, audio",null,null,42],["Conversion de la parole en texte",12,20,41],["Apprentissage automatique (données)",19,27,39],["Aide à la décision",17,24,35],["Reconnaissance d’images",13,17,31],["Machines mobiles autonomes",10,12,17]];
+const s3=hbar("#g3",{2023:TEC.map(d=>[d[0],d[1]]),2024:TEC.map(d=>[d[0],d[2]]),2025:TEC.map(d=>[d[0],d[3]])},{max:55,col:"var(--b)",lw:290});
+const p3=ctl("#c3",["2023","2024","2025"],s3,true);R.s3=()=>p3("2023");
+
+/* 4 Recrutement */
+const REC=[[2011,35739,16648,1.2,-.1,-.1],[2012,33959,16029,1.2,.1,-.1],[2013,31494,16319,1.1,0,-.3],[2014,29663,17357,.9,-.2,-.4],[2015,31957,19052,1,-.1,-.4],[2016,35659,20830,1.5,.1,-.3],[2017,41529,25832,1.9,.3,0],[2018,49724,32720,2.3,.6,.2],[2019,55014,36990,1.7,.6,.3],[2020,53302,35782,1.1,.5,.1],[2021,47210,33555,1.4,.6,.3],[2022,44931,34735,1.4,.8,.6],[2023,42635,34441,1.1,.7,.6]];
+const L=d3.select("#g4").append("svg").attr("viewBox","0 0 800 380"),X=d3.scaleLinear([2011,2023],[60,770]),
+G=L.append("g"),tp=$("#tp");let mode="Projets de recrutement",cfg;
+function line(m){mode=m;G.selectAll("*").remove();
+ const rec=m[0]=="P",S=rec?[[1,"Ingénieurs de l’informatique","var(--a)"],[2,"Techniciens de l’informatique","var(--b)"]]:[[3,"Ingénieurs","var(--a)"],[4,"Techniciens","var(--b)"],[5,"Ensemble des métiers","var(--c)"]],
+ Y=rec?d3.scaleLinear([0,60000],[340,20]):d3.scaleLinear([-.6,2.5],[340,20]);cfg={S,Y,rec};
+ G.selectAll("line.gl").data(Y.ticks(5)).join("line").attr("class","gl").attr("x1",60).attr("x2",770).attr("y1",Y).attr("y2",Y);
+ G.selectAll("text.ax").data(Y.ticks(5)).join("text").attr("class","ax").attr("x",52).attr("y",Y).attr("dy",".35em").attr("text-anchor","end").text(d=>rec?d/1000+" k":d);
+ G.selectAll("text.yr").data(REC.filter((d,i)=>i%2==0)).join("text").attr("class","ax").attr("x",d=>X(d[0])).attr("y",364).attr("text-anchor","middle").text(d=>d[0]);
+ if(rec)G.append("path").attr("d",d3.area().x(d=>X(d[0])).y0(340).y1(d=>Y(d[1]))(REC)).attr("fill","var(--a)").attr("opacity",.12);
+ else G.append("line").attr("x1",60).attr("x2",770).attr("y1",Y(0)).attr("y2",Y(0)).attr("stroke","var(--mut)").attr("stroke-dasharray","4 4");
+ S.forEach(([i,n,c])=>{const p=G.append("path").attr("d",d3.line().x(d=>X(d[0])).y(d=>Y(d[i])).curve(d3.curveMonotoneX)(REC)).attr("fill","none").attr("stroke",c).attr("stroke-width",3.5),l=p.node().getTotalLength();
+  p.attr("stroke-dasharray",l).attr("stroke-dashoffset",reduce?0:l).transition().duration(T*2).attr("stroke-dashoffset",0);
+  G.append("text").attr("x",772).attr("y",Y(REC[12][i])-(i==5?-12:6)).attr("text-anchor","end").attr("dy","-.2em").style("fill",c).style("font-weight",800).text(n)});
+ if(rec)G.append("text").attr("x",X(2019)).attr("y",Y(55014)-12).attr("text-anchor","middle").text("Pic 2019 : 55 014");
+ G.append("line").attr("id","vr").attr("y1",20).attr("y2",340).attr("stroke","var(--fg)").attr("opacity",0)}
+L.append("rect").attr("x",60).attr("y",0).attr("width",710).attr("height",345).attr("fill","transparent").on("mousemove",e=>{
+ const r=L.node().getBoundingClientRect(),px=(e.clientX-r.left)/r.width*800,yr=Math.max(2011,Math.min(2023,Math.round(X.invert(px)))),d=REC[yr-2011];
+ G.select("#vr").attr("x1",X(yr)).attr("x2",X(yr)).attr("opacity",.5);
+ tp.innerHTML="<b>"+yr+"</b><br>"+cfg.S.map(([i,n,c])=>`<span style="color:${c}">●</span> ${n} : <b>${cfg.rec?d[i].toLocaleString("fr-FR"):String(d[i]).replace(".",",")}</b>`).join("<br>");
+ const f=L.node().parentNode.getBoundingClientRect();tp.style.opacity=1;tp.style.left=Math.min(e.clientX-f.left+14,f.width-230)+"px";tp.style.top=(e.clientY-f.top-70)+"px"}).on("mouseleave",()=>{tp.style.opacity=0;G.select("#vr").attr("opacity",0)});
+const p4=ctl("#c4",["Projets de recrutement","Tension du marché"],line);R.s4=()=>p4("Projets de recrutement");
+
+/* 5 Taille */
+const s5=hbar("#g5",{"Adoption IA (2025)":[["10 à 49 salariés",15],["50 à 249 salariés",31],["250 salariés ou plus",58]],"Recrutent des spécialistes TIC (2024)":[["10 à 49 salariés",5],["50 à 249 salariés",16],["250 salariés ou plus",52]],"Difficultés pour recruter (2024)":[["10 à 49 salariés",60],["50 à 249 salariés",54],["250 salariés ou plus",65]]},{sort:false,col:"var(--c)",lw:200,rh:44});
+const p5=ctl("#c5",["Adoption IA (2025)","Recrutent des spécialistes TIC (2024)","Difficultés pour recruter (2024)"],s5);R.s5=()=>p5("Adoption IA (2025)");
+const s6=hbar("#g6",{o:[["Information-communication",4.2],["250 salariés ou plus",4.1],["Activités spécialisées et techniques",2.5],["CA supérieur à 1,5 Md€",2.2],["Plus de 15 % d’ingénieurs et cadres tech.",1.8],["Commerce, immobilier (chacun)",1.8],["Firme multinationale",1.6]]},{max:5,u:" ×",col:"var(--a)",lw:300});
+R.s5b=()=>s6("o");
+
+/* 6 Freins */
+const s7=hbar("#g7",{"Ensemble":[["Pas d’utilité pour l’entreprise",71],["Manque d’expertise",54],["Incompatibilité avec les équipements",38],["Protection des données",38],["Manque de clarté juridique",38],["Coûts trop élevés",32],["Données nécessaires difficiles",29],["Considérations éthiques",25]],"10-49 sal.":[["Pas d’utilité pour l’entreprise",71],["Manque d’expertise",53],["Incompatibilité avec les équipements",38],["Protection des données",37],["Manque de clarté juridique",36],["Coûts trop élevés",31],["Données nécessaires difficiles",28],["Considérations éthiques",24]],"250 sal. et plus":[["Pas d’utilité pour l’entreprise",54],["Manque d’expertise",73],["Incompatibilité avec les équipements",46],["Protection des données",53],["Manque de clarté juridique",50],["Coûts trop élevés",40],["Données nécessaires difficiles",49],["Considérations éthiques",27]]},{col:"var(--c)",lw:270});
+const p7=ctl("#c7",["Ensemble","10-49 sal.","250 sal. et plus"],s7);R.s6=()=>p7("Ensemble");
+const s8=hbar("#g8",{o:[["Manque de candidatures",86],["Attentes salariales trop élevées",77],["Manque d’expérience",63],["Diplômes ou formations inadaptés",47]]},{col:"var(--b)",lw:270});R.s6b=()=>s8("o");
+
+/* 7 Métiers */
+const FAM=[["Informatique, systèmes d’information",48,32,53],["Management et stratégie",18,22,16],["Communication et interface utilisateur",13,30,8],["Expertise et conseil",10,9,11],["Infrastructures réseaux, télécoms",7,2,9],["Analyse de données et IA",3,5,3]];
+const s9=hbar("#g9",{Ensemble:FAM.map(d=>[d[0],d[1]]),Femmes:FAM.map(d=>[d[0],d[2]]),Hommes:FAM.map(d=>[d[0],d[3]])},{max:60,col:"var(--a)",lw:300});
+const p9=ctl("#c9",["Ensemble","Femmes","Hommes"],s9);R.s7=()=>p9("Ensemble");
+
+/* 9 Donut, barres empilées, histogramme */
+(()=>{const DD={2024:[47,25,15,13,2.05],2025:[41,23,12,24,2.52]},NN=["1 technologie","2 technologies","3 technologies","4 ou plus"],op=[.3,.5,.75,1],
+ sv=d3.select("#g10").append("svg").attr("viewBox","0 0 560 300"),g=sv.append("g").attr("transform","translate(150,150)"),
+ arc=d3.arc().innerRadius(72).outerRadius(138).padAngle(.02).cornerRadius(5),pie=d3.pie().sort(null).value(d=>d),
+ ps=g.selectAll("path").data(pie([1,1,1,1])).join("path").attr("fill","var(--b)").attr("fill-opacity",(d,i)=>op[i]).each(function(d){this._c=d}),
+ c1=g.append("text").attr("text-anchor","middle").style("font-size","40px").style("font-weight",800),
+ lg=sv.selectAll("g.l").data(NN).join("g").attr("transform",(d,i)=>`translate(330,${80+i*40})`);
+ g.append("text").attr("text-anchor","middle").attr("dy","2.4em").attr("class","ax").text("technologies en moyenne");
+ lg.append("rect").attr("width",18).attr("height",18).attr("rx",4).attr("fill","var(--b)").attr("fill-opacity",(d,i)=>op[i]);
+ const lt=lg.append("text").attr("x",28).attr("y",14).attr("class","v");
+ const set=k=>{ps.data(pie(DD[k].slice(0,4))).transition().duration(T).attrTween("d",function(d){const i=d3.interpolate(this._c,d);this._c=d;return t=>arc(i(t))});
+  c1.text(String(DD[k][4]).replace(".",","));lt.text((d,i)=>d+" : "+DD[k][i]+" %")},p10=ctl("#c10",["2024","2025"],set);
+ const GR=[["Groupe 1",25,8],["Groupe 2",34,14],["Groupe 3",16,10],["Groupe 4",15,20],["Groupe 5",10,48]],o5=[.25,.4,.6,.8,1],
+ s2=d3.select("#g11").append("svg").attr("viewBox","0 0 800 250"),x=d3.scaleLinear([0,100],[170,780]),rs=[];
+ [["Part des entreprises",1],["Part des salariés",2]].forEach(([n,j],r)=>{let c=0;s2.append("text").attr("x",160).attr("y",r*80+40).attr("text-anchor","end").text(n);
+  GR.forEach((d,i)=>{const gg=s2.append("g").attr("transform",`translate(${x(c)},${r*80+10})`);c+=d[j];
+   const re=gg.append("rect").attr("height",56).attr("width",0).attr("fill","var(--a)").attr("fill-opacity",o5[i]).attr("stroke","var(--bg)").attr("stroke-width",2);re.append("title").text(d[0]+" : "+d[j]+" %");
+   const tx=gg.append("text").attr("class","v").attr("y",33).attr("x",(x(d[j])-x(0))/2).attr("text-anchor","middle").attr("opacity",0).text(d[j]>=8?d[j]+" %":"");rs.push([re,tx,d[j]])})});
+ GR.forEach((d,i)=>{s2.append("rect").attr("x",170+i*125).attr("y",190).attr("width",14).attr("height",14).attr("rx",3).attr("fill","var(--a)").attr("fill-opacity",o5[i]);s2.append("text").attr("class","ax").attr("x",190+i*125).attr("y",202).text(d[0])});
+ s2.append("text").attr("x",170).attr("y",236).style("fill","var(--b)").style("font-weight",800).text("10 % des entreprises (groupe 5) = 48 % des salariés");
+ const TS=[["10 à 49 salariés",15,17],["50 à 249 salariés",31,30],["250 salariés ou plus",58,55]],s3c=d3.select("#g12").append("svg").attr("viewBox","0 0 800 340"),
+ xb=d3.scaleBand(TS.map(d=>d[0]),[60,780]).paddingInner(.3),y=d3.scaleLinear([0,70],[280,20]),cb=[];
+ s3c.selectAll("line").data(y.ticks(7)).join("line").attr("class","gl").attr("x1",60).attr("x2",780).attr("y1",y).attr("y2",y);
+ s3c.selectAll("text.ax").data(y.ticks(7)).join("text").attr("class","ax").attr("x",52).attr("y",y).attr("dy",".35em").attr("text-anchor","end").text(d=>d+" %");
+ TS.forEach(d=>{s3c.append("text").attr("x",xb(d[0])+xb.bandwidth()/2).attr("y",306).attr("text-anchor","middle").text(d[0]);
+  [[1,"var(--b)",0],[2,"var(--c)",1]].forEach(([j,c,k])=>{const w=xb.bandwidth()/2-3,bx=xb(d[0])+k*(w+6),re=s3c.append("rect").attr("x",bx).attr("y",280).attr("width",w).attr("height",0).attr("rx",4).attr("fill",c);
+   re.append("title").text((j==1?"France":"UE")+" : "+d[j]+" %");const t=s3c.append("text").attr("class","v").attr("x",bx+w/2).attr("y",274).attr("text-anchor","middle").attr("opacity",0).text(d[j]+" %");cb.push([re,t,d[j]])})});
+ [["France","var(--b)"],["Union européenne","var(--c)"]].forEach(([n,c],i)=>{s3c.append("rect").attr("x",560+i*110).attr("y",324).attr("width",12).attr("height",12).attr("rx",3).attr("fill",c);s3c.append("text").attr("class","ax").attr("x",578+i*110).attr("y",335).text(n)});
+ R.s9=()=>{p10("2024");setTimeout(()=>p10("2025"),1800);
+  rs.forEach(([re,tx,v],i)=>{re.transition().duration(T+400).delay(i*60).attr("width",x(v)-x(0));tx.transition().delay(T+400+i*60).attr("opacity",1)});
+  cb.forEach(([re,t,v],i)=>{re.transition().duration(T+400).delay(i*80).attr("y",y(v)).attr("height",280-y(v));t.transition().duration(T+400).delay(i*80).attr("y",y(v)-8).attr("opacity",1)})}})();
+
+/* Révélation au scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=e.target.id;[i,i+"b"].forEach(k=>{if(R[k]){R[k]();delete R[k]}})}}),{threshold:.25});
+document.querySelectorAll("section").forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
